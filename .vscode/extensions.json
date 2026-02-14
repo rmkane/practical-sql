@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "dbcode.dbcode",
+    "EditorConfig.EditorConfig",
+    "ms-azuretools.vscode-containers"
+  ]
+}

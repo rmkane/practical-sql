@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Practical SQL",
+      "Group": "Servers",
+      "Host": "db",
+      "Port": 5432,
+      "MaintenanceDB": "practical_sql_db",
+      "Username": "practical_sql_user",
+      "SSLMode": "prefer"
+    }
+  }
+}

@@ -4,8 +4,8 @@
 
 CONTAINER_NAME := practical-sql-container
 
-POSTGRES_USER ?= practical_sql_user
-POSTGRES_DB ?= practical_sql_db
+POSTGRES_USER ?= analysis_user
+POSTGRES_DB ?= analysis
 
 CYAN := \033[0;36m
 RESET := \033[0m

@@ -8,9 +8,9 @@ Example env:
 
 ```sh
 # PostgreSQL
-POSTGRES_USER=practical_sql_user
-POSTGRES_PASSWORD=practical_sql_password
-POSTGRES_DB=practical_sql_db
+POSTGRES_USER=analysis_user
+POSTGRES_PASSWORD=postgres
+POSTGRES_DB=analysis
 
 # pgAdmin
 PGADMIN_DEFAULT_EMAIL=admin@admin.com
